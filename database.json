@@ -1,38 +1,65 @@
 {
   "users": [
     {
+      "id": "100",
+      "username": "admin",
+      "password": "admin123",
+      "email": "admin@gmail.com",
+      "phone": "0123456789",
+      "role": "admin"
+    },
+    {
       "id": "1",
-      "name": "Nguyen Van A",
+      "name": "NguyenVanA",
       "password": 12345,
-      "email": "vana@gmail.com"
+      "email": "vana@gmail.com",
+      "role": "user"
     },
     {
       "id": "2",
       "username": "TanTan",
       "password": "12345",
       "email": "tantan@gmail.com",
-      "phone": "0123456789"
+      "phone": "0123456789",
+      "role": "user"
     },
     {
       "id": "3",
       "username": "abc",
       "password": "123",
       "email": "abc@gmail.com",
-      "phone": "12345678"
+      "phone": "12345678",
+      "role": "user"
     },
     {
       "id": "4",
       "username": "tt",
       "password": "123",
       "email": "tt@gmail.com",
-      "phone": "121345"
+      "phone": "121345",
+      "role": "user"
     },
     {
       "id": "5",
       "username": "bnt",
       "password": "123",
       "email": "bnt@gmail.com",
-      "phone": "1234567890"
+      "phone": "1234567890",
+      "role": "user"
+    },
+    {
+      "id": "101",
+      "username": "tantan",
+      "password": "123",
+      "email": "kullkiet@gmail.com",
+      "phone": "0347187319"
+    },
+    {
+      "id": "102",
+      "username": "kietq",
+      "password": "123",
+      "email": "kullkiet7@gmail.com",
+      "phone": "0347187319"
     }
   ],
   "categories": [
@@ -88,10 +115,11 @@
   ],
   "products": [
     {
-      "id": "1",
-      "img": "CaPheSuaDa.webp",
       "name": "Cà phê sữa đá",
-      "price": 35000,
+      "price": 40000,
+      "img": "CaPheSuaDa.webp",
+      "description": "",
+      "id": "1",
       "categories_item_id": 6
     },
     {
@@ -682,6 +710,13 @@
       "total": 35000,
       "status": "Chưa thanh toán",
       "time": "2025-08-12T17:12:51.849Z"
+    },
+    {
+      "id": "11",
+      "user_id": "4",
+      "total": 80000,
+      "status": "Chưa thanh toán",
+      "time": "2025-08-14T03:04:41.913Z"
     }
   ],
   "orders_details": [
@@ -732,6 +767,14 @@
       "size_id": "1",
       "quantity": 1,
       "price": 35000
+    },
+    {
+      "id": "6",
+      "order_id": "11",
+      "products_id": "6",
+      "size_id": "1",
+      "quantity": 1,
+      "price": 80000
     }
   ],
   "orders_details_toppings": [
@@ -807,6 +850,14 @@
       "rating": 2,
       "text": "có vẻ kh hợp với tôi",
       "date": "2025-08-13T12:29:25.793Z"
+    },
+    {
+      "id": "adfd",
+      "productId": "1",
+      "username": "kietq",
+      "rating": 5,
+      "text": "rẻ ",
+      "date": "2025-08-14T03:43:48.917Z"
     }
   ]
 }
